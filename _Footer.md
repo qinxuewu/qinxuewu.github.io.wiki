@@ -1,8 +1,4 @@
 
-#   简介
-Java 知识点学习
-
-
 ##  关于
 - email:  870439570@qq.com
 - 个人博客：https://blog.qinxuewu.club/
